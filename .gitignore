@@ -1,8 +1,50 @@
-*.zip
-*.rar
-*.7z
+# ── Python ──
 __pycache__/
-*.pyc
+*.py[cod]
+*.so
+*.egg-info/
+.Python
+
+# ── 虚拟环境 ──
 venv/
+.venv/
+env/
+ENV/
+
+# ── 环境变量（含 API Key，绝对不能提交）──
+.env
+.env.local
+.env.*.local
+
+# ── 数据（源 PDF、构建产物为用户自备的大文件/构建产物，不进仓库）──
+data/pdfs/*
 data/index/*
-project_complete/
+
+# 评估集例外：qa_pairs.jsonl 是自建评估方法论的核心产出，体积小，随仓库一起提交
+data/eval/*
+!data/eval/qa_pairs.jsonl
+
+# 保留空目录占位
+!data/pdfs/.gitkeep
+!data/index/.gitkeep
+!data/eval/.gitkeep
+
+# ── 模型缓存 ──
+.cache/
+hf_cache/
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── 日志与临时 ──
+*.log
+tmp/
+temp/
