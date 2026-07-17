@@ -1,0 +1,8 @@
+*.zip
+*.rar
+*.7z
+__pycache__/
+*.pyc
+venv/
+data/index/*
+project_complete/
